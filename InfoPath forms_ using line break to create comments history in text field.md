@@ -1,4 +1,4 @@
-# Using line break in a text fiels with out XML data connection to create a comment history
+# Using line break in a text fiels with out XML data connection to create a comment history.
 
 The main idea of this process is to create a running commentary functionality in a text box. Every time a user performs an action a text comment will be added with date and time. This comment will move all the existing comments to next line in a text box, without using XML file as an external data connection. This method works only in a text box field, not in Rich Text field.
 
